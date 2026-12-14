@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="เว็บไซต์แนะนำตัวและประวัติส่วนตัวของนายนำชัย กุบแก้ว">
+  <title>My Profile | นำชัย กุบแก้ว</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --main: #4935d4;
+      --second: #bd299c;
+      --dark: #202033;
+      --muted: #6c7180;
+      --light: #f5f4fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Prompt", sans-serif;
+      color: var(--dark);
+      background: #fff;
+      scroll-behavior: smooth;
+    }
+    .navbar { box-shadow: 0 2px 16px rgba(30, 25, 70, .06); }
+    .navbar-brand { color: var(--main) !important; font-weight: 800; }
+    .nav-link { font-weight: 500; }
+    .nav-link:hover { color: var(--main); }
+    .hero {
+      min-height: 640px;
+      display: flex;
+      align-items: center;
+      padding: 80px 0;
+      overflow: hidden;
+      background: linear-gradient(135deg, #fff 45%, #f4f0ff 100%);
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 7px 15px;
+      border-radius: 30px;
+      color: #fff;
+      font-size: .85rem;
+      font-weight: 600;
+      background: linear-gradient(90deg, var(--main), var(--second));
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, var(--main), var(--second));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 800; line-height: 1.15; }
+    .hero-photo-wrap {
+      width: min(390px, 85%);
+      margin: 25px auto 0;
+      padding: 13px;
+      border-radius: 34px;
+      background: linear-gradient(145deg, var(--main), var(--second));
+      box-shadow: 0 22px 55px rgba(73, 53, 212, .2);
+      transform: rotate(2deg);
+    }
+    .hero-photo {
+      display: block;
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 25px;
+      background: #eee;
+      transform: rotate(-2deg);
+    }
+    .section { padding: 85px 0; }
+    .section-light { background: var(--light); }
+    .section-title { font-weight: 800; margin-bottom: 12px; }
+    .section-subtitle { color: var(--muted); margin-bottom: 42px; }
+    .info-card, .interest-card {
+      height: 100%;
+      padding: 28px;
+      border: 0;
+      border-radius: 20px;
+      background: #fff;
+      box-shadow: 0 8px 28px rgba(30, 25, 70, .07);
+    }
+    .icon-circle {
+      display: inline-flex;
+      width: 54px;
+      height: 54px;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      border-radius: 16px;
+      color: #fff;
+      font-size: 1.4rem;
+      background: linear-gradient(135deg, var(--main), var(--second));
+    }
+    .interest-card { transition: transform .2s ease; }
+    .interest-card:hover { transform: translateY(-6px); }
+    .interest-card h5 { font-weight: 700; }
+    .contact-box {
+      padding: 42px;
+      border-radius: 24px;
+      color: #fff;
+      background: linear-gradient(120deg, var(--main), var(--second));
+    }
+    footer { color: var(--muted); }
+    .btn-gradient {
+      color: #fff;
+      border: 0;
+      background: linear-gradient(90deg, var(--main), var(--second));
+    }
+    .btn-gradient:hover { color: #fff; opacity: .9; }
+    @media (max-width: 767px) {
+      .hero { text-align: center; padding: 60px 0; }
+      .hero-photo { height: 360px; }
+      .section { padding: 65px 0; }
+      .contact-box { padding: 28px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fs-4" href="#home">Toto Profile</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+        aria-expanded="false" aria-label="เปิดเมนู">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link px-3" href="#home">หน้าแรก</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#about">เกี่ยวกับฉัน</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#education">การศึกษา</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#interests">ความสนใจ</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#contact">ติดต่อ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Home / Hero -->
+    <header class="hero" id="home">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow mb-4">STUDENT · GIS · WEB MAPPING</span>
+            <p class="fs-4 text-secondary mt-4 mb-2">ยินดีต้อนรับเข้าสู่เว็บไซต์</p>
+            <h1><span class="gradient-text">My Profile</span><br>นำชัย กุบแก้ว</h1>
+            <p class="lead text-secondary mt-4">
+              สวัสดีครับ ผมชื่อเล่นโตโต้ เป็นนักศึกษาที่สนใจด้านภูมิสารสนเทศ
+              เทคโนโลยี และการพัฒนาเว็บไซต์
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4 justify-content-center justify-content-lg-start">
+              <a class="btn btn-gradient btn-lg px-4" href="#about">รู้จักฉัน</a>
+              <a class="btn btn-outline-dark btn-lg px-4" href="#education">ประวัติการศึกษา</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-photo-wrap">
+              <img class="hero-photo" src="assets/profile.png" alt="รูปโปรไฟล์">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title display-5"><span class="gradient-text">About Me</span></h2>
+          <p class="section-subtitle">ข้อมูลแนะนำตัวของฉัน</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="info-card text-center">
+              <div class="icon-circle"><i class="bi bi-person-fill"></i></div>
+              <h3 class="fw-bold mb-3">นายนำชัย กุบแก้ว</h3>
+              <p class="text-secondary mb-4">
+                ชื่อเล่น <strong>โตโต้</strong> เป็นนักศึกษาที่สนใจการเรียนรู้สิ่งใหม่ ๆ
+                โดยเฉพาะเทคโนโลยีคอมพิวเตอร์ ระบบสารสนเทศภูมิศาสตร์
+                และการประยุกต์ใช้แผนที่บนเว็บไซต์
+              </p>
+              <div class="row g-3 text-start">
+                <div class="col-md-6"><strong><i class="bi bi-person me-2 gradient-text"></i>ชื่อเล่น:</strong> โตโต้</div>
+                <div class="col-md-6"><strong><i class="bi bi-mortarboard me-2 gradient-text"></i>สถานะ:</strong> นักศึกษา</div>
+                <div class="col-md-6"><strong><i class="bi bi-geo-alt me-2 gradient-text"></i>สถาบัน:</strong> มหาวิทยาลัยขอนแก่น</div>
+                <div class="col-md-6"><strong><i class="bi bi-book me-2 gradient-text"></i>รหัสวิชา:</strong> CP373231</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title display-5"><span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">ประวัติการศึกษา</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-lg-7">
+            <div class="info-card text-center">
+              <div class="icon-circle"><i class="bi bi-mortarboard-fill"></i></div>
+              <h4 class="fw-bold">มหาวิทยาลัยขอนแก่น</h4>
+              <p class="text-secondary mb-2">สาขาวิชาภูมิสารสนเทศศาสตร์</p>
+              <p class="mb-0">วิทยาลัยการคอมพิวเตอร์</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interests -->
+    <section class="section section-light" id="interests">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title display-5"><span class="gradient-text">My Interests</span></h2>
+          <p class="section-subtitle">สิ่งที่สนใจและอยากเรียนรู้</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="interest-card text-center">
+              <div class="icon-circle"><i class="bi bi-map"></i></div>
+              <h5>ภูมิสารสนเทศ</h5>
+              <p class="text-secondary mb-0">การจัดการข้อมูลเชิงพื้นที่ แผนที่ดิจิทัล และ GIS</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="interest-card text-center">
+              <div class="icon-circle"><i class="bi bi-code-slash"></i></div>
+              <h5>เทคโนโลยีและเว็บไซต์</h5>
+              <p class="text-secondary mb-0">การเขียนโปรแกรมและการพัฒนาเว็บไซต์ด้วยเทคโนโลยีใหม่ ๆ</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="interest-card text-center">
+              <div class="icon-circle"><i class="bi bi-controller"></i></div>
+              <h5>กีฬาและกิจกรรม</h5>
+              <p class="text-secondary mb-0">การเล่นกีฬา การทำกิจกรรม และการทำงานร่วมกับผู้อื่น</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box text-center">
+          <h2 class="fw-bold mb-3">Thank You</h2>
+          <p class="lead mb-0">ขอบคุณที่เข้าชมเว็บไซต์แนะนำตัวของผม</p>
+          <p class="mt-2 mb-0">จัดทำเพื่อประกอบการเรียนรายวิชา CP373231 Web Mapping Application</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-white">
+    <div class="container text-center">
+      <small>Copyright &copy; 2026 Nanchai Kubkaew | My Profile</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
